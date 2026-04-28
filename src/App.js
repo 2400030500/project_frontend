@@ -30,7 +30,7 @@ function App() {
   const logout = () => {
     setUser(null);
     localStorage.removeItem('user');
-    window.location.href = "/login";
+    window.location.href = "/";
   };
 
   return (
