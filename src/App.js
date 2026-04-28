@@ -225,7 +225,7 @@ function ForgotPassword() {
         try {
             await axios.post(`${API_URL}/api/auth/reset-password`, { email, otp, newPassword: newPass });
             setMsg("Password Reset Successful! Redirecting to Login...");
-            setTimeout(() => window.location.href = '/login', 2000);
+            setTimeout(() => window.location.href = '/', 2000);
         } catch(err) { 
             setMsg("Error resetting password."); 
         }
