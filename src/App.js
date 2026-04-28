@@ -39,7 +39,7 @@ function App() {
         {user && <Navbar user={user} logout={logout} />}
         <div className="main-content">
           <Routes>
-            <Route path="/login" element={!user ? <Login onLogin={login} /> : <Navigate to={user.role === 'ADMIN' ? "/admin/home" : "/home"} />} />
+            <Route path="/" element={!user ? <Login onLogin={login} /> : <Navigate to={user.role === 'ADMIN' ? "/admin/home" : "/home"} />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/home" element={user?.role === 'STUDENT' ? <StudentHome /> : <Navigate to="/login" />} />
             <Route path="/feedback" element={user?.role === 'STUDENT' ? <StudentFeedback user={user} /> : <Navigate to="/login" />} />
