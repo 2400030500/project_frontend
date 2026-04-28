@@ -11,7 +11,7 @@ function StudentProfile({ user }) {
     const mockDetails = {
         username: user.username,
         email: user.email || "student@example.com",
-        phone:user.phone// 9896567544, // Mock data
+        phone:user.phone|| 9896567544, // Mock data
         parentName: user.parentName||"parent", // Mock data
         address: user.address|| "123 Main St, City, Country", // Mock data
         branch: user.branch||"Computer Science", // Mock data
